@@ -90,6 +90,7 @@ GET /api/orders
 
 ### 1. Clone Repository
 ```bash
+```
 git clone https://github.com/saurabh214p/ecommerce-.git
 cd ecommerce-
 2. Configure Database
@@ -106,6 +107,7 @@ mvn spring-boot:run
 mvn test
 🧹 SonarQube Analysis
 mvn sonar:sonar
+```
 📊 Key Highlights
 Designed scalable REST APIs using Spring Boot
 Implemented secure authentication using JWT
